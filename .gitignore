@@ -1,0 +1,23 @@
+build
+mx.scratch
+SmartFarm.zip
+
+# ============ IDE / Editor ============
+.idea/
+.vscode/
+.settings/
+
+# ============ 个人学习资料（不属于项目本体） ============
+面试准备/
+学习.md
+MISSION.md
+RESOURCES.md
+reference/
+assets/
+
+# ============ 未使用的 LL 驱动头文件（本工程仅使用 HAL 库） ============
+Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_*.h
+
+# ============ OS junk ============
+Thumbs.db
+.DS_Store
